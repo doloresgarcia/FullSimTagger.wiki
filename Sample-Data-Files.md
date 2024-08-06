@@ -5,9 +5,10 @@
 `/eos/experiment/fcc/ee/generation/DelphesEvents/winter2023_training/IDEA/` - for IDEA
 `/eos/experiment/fcc/ee/generation/DelphesEvents/winter2023_training/IDEA_SiTracking/` - for CLD
 
-## IDEA 365 Sample Files:
+## IDEA 365:
 
-`/eos/experiment/fcc/ee/jet_flavour_tagging/winter2023/samples_v5/IDEA_365_training`
+`/eos/experiment/fcc/ee/jet_flavour_tagging/winter2023/samples_v5/IDEA_365_training` - sample files
+`/afs/cern.ch/user/e/emarlin/public/IDEA_365_config.yaml` - config file
 
 ## Codes used to generate these files: 
 
