@@ -7,8 +7,12 @@
 
 ## IDEA 365:
 
-`/eos/experiment/fcc/ee/jet_flavour_tagging/winter2023/samples_v5/IDEA_365_training` - sample files
+`/eos/experiment/fcc/ee/jet_flavour_tagging/winter2023/samples_v5/IDEA_365_training/` - sample files
 `/afs/cern.ch/user/e/emarlin/public/IDEA_365_config.yaml` - config file
+
+## CLD 240:
+
+`/eos/experiment/fcc/ee/jet_flavour_tagging/winter2023/samples_v5/CLD_240_training/` - sample files
 
 ## Codes used to generate these files: 
 
