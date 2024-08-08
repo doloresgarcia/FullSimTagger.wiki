@@ -5,6 +5,17 @@
 `/eos/experiment/fcc/ee/generation/DelphesEvents/winter2023_training/IDEA/` - for IDEA
 `/eos/experiment/fcc/ee/generation/DelphesEvents/winter2023_training/IDEA_SiTracking/` - for CLD
 
+## Relavent Commands:
+
+To run sample generation:
+
+`python file/dir/stage_all.py` 
+Use --opt 1 or 2 to run stage 1 or 2 specifically otherwise for each class it will run stage 1 then 2 and then repeat for the next class.
+
+Training command:
+
+`torchrun --standalone --nnodes=1 --nproc_per_node=4 -m weaver.train --data-train /eos/experiment/fcc/ee/jet_flavour_tagging/winter2023/samples_v5/stage2_H* --data-config /home/mgarciam/emarlin/weaver-core/weaver/nn/IDEA_365_config.yaml --model-prefix /afs/cern.ch/user/e/emarlin/private/weaver-core/weights --num-workers 0 --gpus 0,1,2,3 --batch-size 2048 --start-lr 1e-3 --num-epochs 40 --optimizer ranger --fetch-step 0.01 --log-wandb --wandb-displayname ND_PT_2048_ip0p2`
+
 ## IDEA 365:
 
 `/eos/experiment/fcc/ee/jet_flavour_tagging/winter2023/samples_v5/IDEA_365_training/` - sample files
